@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; background:
+  radial-gradient(1200px 800px at 20% -10%, rgba(124,58,237,.25), transparent 40%),
+  radial-gradient(800px 600px at 120% 20%, rgba(245,158,11,.15), transparent 40%),
+  #0F1021;
+}
+@keyframes pop { 0% { transform: scale(.96); } 70% { transform: scale(1.02); } 100% { transform: scale(1); } }
